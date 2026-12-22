@@ -1,0 +1,1156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f6">
+
+<title>Christmas Eve | S V Residency</title>
+
+<style>
+:root {
+  --bg: #faf9f6;
+  --white: #ffffff;
+  --text: #292929;
+  --muted: #777873;
+  --red: #a85f61;
+  --green: #78917e;
+  --soft-red: #f7eeee;
+  --soft-green: #eef3ee;
+  --border: #e9e7e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  min-height: 65px;
+  padding: 12px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(250,249,246,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -.03em;
+}
+
+.brand::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 8px 0 0 -2px #c5a66b,
+             -8px 0 0 -2px var(--green);
+}
+
+/* GENERAL */
+
+main {
+  width: min(1080px, calc(100% - 36px));
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+/* INVITATION */
+
+.invitation {
+  padding: 65px 0;
+}
+
+.invitation h1 {
+  max-width: 750px;
+  margin: 12px 0 24px;
+  font: 500 clamp(2.2rem,5vw,4rem)/1.1 Georgia,serif;
+  letter-spacing: -.04em;
+}
+
+.invitation h1 em {
+  color: var(--red);
+}
+
+.pre-event {
+  padding: 13px 16px;
+  margin-bottom: 28px;
+  background: var(--soft-green);
+  border: 1px solid #e2e9e1;
+  border-radius: 13px;
+  color: #49614f;
+  font-size: .9rem;
+}
+
+.poster-layout {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.poster {
+  position: relative;
+  overflow: hidden;
+  border: 7px solid white;
+  border-radius: 18px;
+  box-shadow: 0 16px 45px #30272012;
+}
+
+.poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Replaces the original poster heading */
+
+.poster-title {
+  position: absolute;
+  top: 4.2%;
+  left: 21.5%;
+  width: 57%;
+  height: 7.4%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 999px;
+  color: #222;
+  font: italic 500 clamp(9px,2.7vw,25px) Georgia,serif;
+  white-space: nowrap;
+}
+
+.event-details h2 {
+  font: 500 clamp(1.7rem,3vw,2.3rem)/1.15 Georgia,serif;
+  margin: 10px 0;
+}
+
+.event-details p {
+  color: var(--muted);
+}
+
+.detail {
+  border-top: 1px solid var(--border);
+  padding: 13px 0;
+}
+
+.detail label {
+  display: block;
+  font-size: .68rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.detail strong {
+  font-weight: 700;
+}
+
+.church-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--red);
+  font-weight: 750;
+  text-underline-offset: 4px;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 11px 18px;
+  background: var(--soft-green);
+  color: #49614f;
+  border-radius: 30px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+/* SONG SECTION */
+
+.section-heading {
+  padding: 38px 0 22px;
+  border-top: 1px solid var(--border);
+}
+
+.section-heading h2 {
+  margin: 6px 0;
+  font: 500 clamp(2rem,4vw,3rem) Georgia,serif;
+}
+
+.songs {
+  display: grid;
+  gap: 22px;
+  padding-bottom: 100px;
+}
+
+.song-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 23px;
+  padding: clamp(24px,5vw,48px);
+  scroll-margin-top: 90px;
+  box-shadow: 0 8px 28px #30272008;
+}
+
+.song-card:focus {
+  outline: 3px solid #a85f6133;
+  outline-offset: 3px;
+}
+
+.song-number {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--soft-red);
+  color: var(--red);
+  margin-right: 10px;
+  font-weight: 800;
+}
+
+.song-subtitle {
+  color: var(--muted);
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.song-card h2 {
+  font: 500 clamp(1.8rem,4vw,2.7rem) Georgia,serif;
+  margin: 20px 0 28px;
+}
+
+.stanzas {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 25px 40px;
+}
+
+.stanza {
+  border-top: 1px solid var(--border);
+  padding-top: 13px;
+}
+
+.stanza h3 {
+  color: var(--green);
+  font-size: .7rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+}
+
+.stanza p {
+  margin: 0;
+  font: 1.08rem/1.85 Georgia,serif;
+}
+
+.song-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  margin-top: 32px;
+  padding-top: 18px;
+}
+
+.song-actions button {
+  border: 0;
+  background: none;
+  color: var(--red);
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.song-actions button:disabled {
+  opacity: .25;
+  cursor: default;
+}
+
+.song-actions span {
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+/* DESKTOP FLOATING NAVIGATION */
+
+.desktop-nav {
+  position: fixed;
+  z-index: 30;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 220px;
+  padding: 13px;
+  background: rgba(255,255,255,.97);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 38px #3027201a;
+  backdrop-filter: blur(15px);
+}
+
+.nav-title {
+  padding: 5px 8px 10px;
+  font-size: .66rem;
+  color: var(--muted);
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.desktop-nav a,
+.mobile-nav a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #555;
+  font-size: .77rem;
+  line-height: 1.3;
+}
+
+.desktop-nav a.active,
+.mobile-nav a.active {
+  background: var(--soft-red);
+  color: var(--red);
+  font-weight: 800;
+}
+
+.desktop-nav a:hover,
+.mobile-nav a:hover {
+  background: var(--soft-green);
+}
+
+.desktop-nav b,
+.mobile-nav b {
+  color: var(--green);
+}
+
+.invite-link {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 5px;
+}
+
+/* MOBILE NAVIGATION */
+
+.mobile-nav {
+  display: none;
+}
+
+footer {
+  padding: 28px 20px 40px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+footer a {
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px) {
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: flex;
+    position: fixed;
+    z-index: 40;
+    left: 50%;
+    bottom: max(12px,env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    width: calc(100% - 22px);
+    max-width: 720px;
+    overflow-x: auto;
+    gap: 4px;
+    padding: 7px;
+    background: rgba(255,255,255,.97);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    box-shadow: 0 8px 28px #30272020;
+    backdrop-filter: blur(15px);
+    scrollbar-width: none;
+  }
+
+  .mobile-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobile-nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 10px 13px;
+    border-radius: 999px;
+  }
+}
+
+@media(max-width:680px) {
+
+  header {
+    min-height: 58px;
+  }
+
+  .invitation {
+    padding-top: 32px;
+  }
+
+  .poster-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .poster {
+    max-width: 440px;
+    margin: auto;
+  }
+
+  .stanzas {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .song-card {
+    padding: 24px 19px;
+  }
+
+  .song-actions button {
+    font-size: .78rem;
+  }
+
+  footer {
+    padding-bottom: 100px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#invitation" class="brand">S V RESIDENCY</a>
+</header>
+
+<main>
+
+<!-- INVITATION -->
+
+<section class="invitation" id="invitation">
+
+  <div class="eyebrow">Christmas Eve · S V Residency</div>
+
+  <h1>
+    A little music, a little joy,
+    <em>the good news of Christmas.</em>
+  </h1>
+
+  <div class="pre-event">
+    ✦ <strong>Christmas Eve celebration</strong> ·
+    You are cordially invited to join us for our Christmas Eve celebration.
+  </div>
+
+  <div class="poster-layout">
+
+    <div class="poster">
+      <img
+        src="assets/invitation-poster.webp"
+        alt="Christmas Eve invitation for S V Residency"
+      >
+      <div class="poster-title">S V RESIDENCY</div>
+    </div>
+
+    <div class="event-details">
+
+      <div class="eyebrow">You're invited</div>
+
+      <h2>Christmas Eve Service</h2>
+
+      <p>
+        Carols · Christmas message · Snacks · Fellowship
+      </p>
+
+      <div class="detail">
+        <label>When</label>
+        <strong>Thursday, 24 December · 7:00 PM</strong>
+      </div>
+
+      <div class="detail">
+        <label>Where</label>
+        <strong>
+          3rd Floor, #10053 (above Mysuru Mart),
+          80 Feet Road, Vijayanagar 4th Stage,
+          Mysore
+        </strong>
+      </div>
+
+      <a
+        class="church-link"
+        href="https://crosscultured.church/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Visit Cross Cultured Church ↗
+      </a>
+
+      <br>
+
+      <a class="cta" href="#songs">
+        Explore the song lyrics ↓
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- SONGS -->
+
+<section id="songs">
+
+  <div class="section-heading">
+    <div class="eyebrow">Sing together</div>
+    <h2>Christmas Carols</h2>
+  </div>
+
+  <div class="songs">
+
+<!-- SONG 1 -->
+
+<article class="song-card" id="song-1" tabindex="-1">
+
+  <span class="song-number">01</span>
+  <span class="song-subtitle">Hymn</span>
+
+  <h2>Come Thou Long Expected Jesus</h2>
+
+  <div class="stanzas">
+
+    <section class="stanza">
+      <h3>Verse 1</h3>
+      <p>
+        Come, Thou long expected Jesus,<br>
+        Born to set Thy people free;<br>
+        From our fears and sins release us;<br>
+        Let us find our rest in Thee.<br>
+        Israel's strength and consolation,<br>
+        Hope of all the earth Thou art;<br>
+        Dear Desire of ev'ry nation,<br>
+        Joy of every longing heart.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 2</h3>
+      <p>
+        Joy to those who long to see Thee<br>
+        Day-spring from on high, appear.<br>
+        Come, Thou promised Rod of Jesse,<br>
+        Of Thy birth, we long to hear!<br>
+        O'er the hills the angels singing<br>
+        News, glad tidings of a birth;<br>
+        "Go to Him your praises bringing<br>
+        Christ the Lord has come to earth!"
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 3</h3>
+      <p>
+        Come to earth to taste our sadness,<br>
+        He whose glories knew no end.<br>
+        By His life He brings us gladness,<br>
+        Our redeemer, Shepherd, Friend.<br>
+        Leaving riches without number,<br>
+        Born within a cattle stall;<br>
+        This the everlasting wonder,<br>
+        Christ was born the Lord of all.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 4</h3>
+      <p>
+        Born Thy people to deliver,<br>
+        Born a child, and yet a King,<br>
+        Born to reign in us for ever,<br>
+        Now Thy gracious kingdom bring.<br>
+        By Thine own eternal Spirit<br>
+        Rule in all our hearts alone;<br>
+        By Thine all-sufficient merit<br>
+        Raise us to Thy glorious throne.
+      </p>
+    </section>
+
+  </div>
+
+  <div class="song-actions">
+    <button disabled>← Previous song</button>
+    <span>1 of 5</span>
+    <button data-step="1">Next song →</button>
+  </div>
+</article>
+
+<!-- SONG 2 -->
+
+<article class="song-card" id="song-2" tabindex="-1">
+
+  <span class="song-number">02</span>
+  <span class="song-subtitle">Congregational Carol</span>
+
+  <h2>O Come All Ye Faithful</h2>
+
+  <div class="stanzas">
+
+    <section class="stanza">
+      <h3>Verse 1</h3>
+      <p>
+        O come, all ye faithful, joyful and triumphant,<br>
+        O come ye, O come ye to Bethlehem!<br>
+        Come, and behold Him, born the King of angels!
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Refrain</h3>
+      <p>
+        O come, let us adore Him;<br>
+        O come, let us adore Him;<br>
+        O come, let us adore Him, Christ, the Lord!
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 2</h3>
+      <p>
+        God of God, Light of Light,<br>
+        Lo, He abhors not the virgin's womb;<br>
+        Very God, begotten not created!
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 3</h3>
+      <p>
+        Sing, choirs of angels; sing in exultation;<br>
+        Sing, all ye citizens of heav'n above!<br>
+        Glory to God, all glory in the highest!
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 4</h3>
+      <p>
+        Yea, Lord, we greet Thee, born this happy morning;<br>
+        Jesus, to Thee be all glory giv'n!<br>
+        Word of the Father, now in flesh appearing!
+      </p>
+    </section>
+
+  </div>
+
+  <div class="song-actions">
+    <button data-step="-1">← Previous song</button>
+    <span>2 of 5</span>
+    <button data-step="1">Next song →</button>
+  </div>
+</article>
+
+<!-- SONG 3 -->
+
+<article class="song-card" id="song-3" tabindex="-1">
+
+  <span class="song-number">03</span>
+  <span class="song-subtitle">Traditional Carol</span>
+
+  <h2>What Child Is This</h2>
+
+  <div class="stanzas">
+
+    <section class="stanza">
+      <h3>Verse 1</h3>
+      <p>
+        What Child is this Who, laid to rest<br>
+        On Mary's lap is sleeping?<br>
+        Whom angels greet with anthems sweet<br>
+        While shepherds watch are keeping?<br>
+        This, this is Christ the King<br>
+        Whom shepherds guard and angels sing<br>
+        Haste, haste, to bring Him laud<br>
+        The Babe, the Son of Mary
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 2</h3>
+      <p>
+        Why lies He in such mean estate<br>
+        Where ox and lamb are feeding?<br>
+        Good Christian, fear, for sinners here<br>
+        The silent Word is pleading<br>
+        Nails, spear shall pierce Him through<br>
+        The cross be borne for me, for you<br>
+        Hail, hail the Word made flesh<br>
+        The Babe, the Son of Mary
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 3</h3>
+      <p>
+        So bring Him incense, gold and myrrh<br>
+        Come peasant, king to own Him<br>
+        The King of kings salvation brings<br>
+        Let loving hearts enthrone Him<br>
+        Raise, raise a song on high<br>
+        The virgin sings her lullaby<br>
+        Joy, joy for Christ is born<br>
+        The Babe, the Son of Mary
+      </p>
+    </section>
+
+  </div>
+
+  <div class="song-actions">
+    <button data-step="-1">← Previous song</button>
+    <span>3 of 5</span>
+    <button data-step="1">Next song →</button>
+  </div>
+</article>
+
+<!-- SONG 4 -->
+
+<article class="song-card" id="song-4" tabindex="-1">
+
+  <span class="song-number">04</span>
+  <span class="song-subtitle">Hymn</span>
+
+  <h2>Hark! The Herald Angels Sing</h2>
+
+  <div class="stanzas">
+
+    <section class="stanza">
+      <h3>Verse 1</h3>
+      <p>
+        Hark! the herald angels sing,<br>
+        "Glory to the new-born King;<br>
+        Peace on earth, and mercy mild;<br>
+        God and sinners reconciled."<br>
+        Joyful, all ye nations, rise,<br>
+        Join the triumph of the skies;<br>
+        With angelic hosts proclaim,<br>
+        "Christ is born in Bethlehem."
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 2</h3>
+      <p>
+        Christ, by highest heav'n adored,<br>
+        Christ, the everlasting Lord:<br>
+        Late in time behold Him come,<br>
+        Offspring of a virgin's womb.<br>
+        Veiled in flesh the Godhead see,<br>
+        Hail th' incarnate Deity!<br>
+        Pleased as man with man to dwell,<br>
+        Jesus our Immanuel.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 3</h3>
+      <p>
+        Hail the heav'n-born Prince of Peace!<br>
+        Hail the Sun of righteousness!<br>
+        Light and life to all He brings,<br>
+        Ris'n with healing in His wings:<br>
+        Mild He lays His glory by,<br>
+        Born that man no more may die;<br>
+        Born to raise the sons of earth;<br>
+        Born to give them second birth.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 4</h3>
+      <p>
+        Come, Desire of nations, come!<br>
+        Fix in us Thy humble home:<br>
+        Rise, the woman's conqu'ring seed,<br>
+        Bruise in us the serpent's head;<br>
+        Adam's likeness now efface,<br>
+        Stamp Thine image in its place:<br>
+        Second Adam from above,<br>
+        Reinstate us in Thy love.
+      </p>
+    </section>
+
+  </div>
+
+  <div class="song-actions">
+    <button data-step="-1">← Previous song</button>
+    <span>4 of 5</span>
+    <button data-step="1">Next song →</button>
+  </div>
+</article>
+
+<!-- SONG 5 -->
+
+<article class="song-card" id="song-5" tabindex="-1">
+
+  <span class="song-number">05</span>
+  <span class="song-subtitle">Hymn</span>
+
+  <h2>Joy to the World</h2>
+
+  <div class="stanzas">
+
+    <section class="stanza">
+      <h3>Verse 1</h3>
+      <p>
+        Joy to the world; the Lord is come;<br>
+        Let Earth receive her King;<br>
+        Let ev'ry heart prepare him room,<br>
+        And heav'n and nature sing.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 2</h3>
+      <p>
+        Joy to the Earth, the Savior reigns;<br>
+        Let men their songs employ,<br>
+        While fields and floods, rocks, hills and plains,<br>
+        Repeat the sounding joy.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 3</h3>
+      <p>
+        No more let sins and sorrows grow,<br>
+        Nor thorns infest the ground;<br>
+        He comes to make his blessings flow<br>
+        Far as the curse is found.
+      </p>
+    </section>
+
+    <section class="stanza">
+      <h3>Verse 4</h3>
+      <p>
+        He rules the world with truth and grace,<br>
+        And makes the nations prove<br>
+        The glories of his righteousness,<br>
+        And wonders of his love.
+      </p>
+    </section>
+
+  </div>
+
+  <div class="song-actions">
+    <button data-step="-1">← Previous song</button>
+    <span>5 of 5</span>
+    <button disabled>Next song →</button>
+  </div>
+</article>
+
+  </div>
+</section>
+
+</main>
+
+<!-- DESKTOP FLOATING NAV -->
+
+<nav class="desktop-nav" aria-label="Song navigation">
+
+  <div class="nav-title">Jump to a song</div>
+
+  <a class="invite-link" href="#invitation">↑ Invitation</a>
+
+  <a href="#song-1" data-song="1"><b>01</b> Come Thou Long Expected Jesus</a>
+  <a href="#song-2" data-song="2"><b>02</b> O Come All Ye Faithful</a>
+  <a href="#song-3" data-song="3"><b>03</b> What Child Is This</a>
+  <a href="#song-4" data-song="4"><b>04</b> Hark! The Herald Angels Sing</a>
+  <a href="#song-5" data-song="5"><b>05</b> Joy to the World</a>
+
+</nav>
+
+<!-- MOBILE FLOATING NAV -->
+
+<nav class="mobile-nav" aria-label="Mobile song navigation">
+
+  <a href="#invitation">Invite</a>
+  <a href="#song-1" data-song="1"><b>01</b> Song 1</a>
+  <a href="#song-2" data-song="2"><b>02</b> Song 2</a>
+  <a href="#song-3" data-song="3"><b>03</b> Song 3</a>
+  <a href="#song-4" data-song="4"><b>04</b> Song 4</a>
+  <a href="#song-5" data-song="5"><b>05</b> Song 5</a>
+
+</nav>
+
+<footer>
+  Christmas Eve celebration ·
+  <a href="https://crosscultured.church/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Cross Cultured Church
+  </a>
+</footer>
+
+<script>
+(() => {
+
+  const cards = [...document.querySelectorAll('.song-card')];
+  const links = [...document.querySelectorAll('[data-song]')];
+
+  const reducedMotion =
+    window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  let scrollFrame = null;
+  let navigationToken = 0;
+
+  // Highlight the currently selected song.
+
+  function setActive(number) {
+
+    links.forEach(link => {
+
+      const active =
+        Number(link.dataset.song) === number;
+
+      link.classList.toggle('active', active);
+
+      if (active && link.closest('.mobile-nav')) {
+
+        link.scrollIntoView({
+          block: 'nearest',
+          inline: 'center',
+          behavior: reducedMotion.matches ? 'auto' : 'smooth'
+        });
+
+      }
+
+    });
+
+  }
+
+  // Navigate directly to any song.
+
+  function navigateToSong(number, updateHistory = true) {
+
+    const card = cards[number - 1];
+
+    if (!card) return;
+
+    navigationToken++;
+
+    const currentToken = navigationToken;
+    const hash = '#song-' + number;
+
+    if (updateHistory && location.hash !== hash) {
+      history.pushState({song: number}, '', hash);
+    }
+
+    setActive(number);
+
+    card.scrollIntoView({
+      behavior: reducedMotion.matches ? 'auto' : 'smooth',
+      block: 'start'
+    });
+
+    card.focus({preventScroll: true});
+
+    // Keep the active highlight stable during smooth scrolling.
+
+    if (!reducedMotion.matches) {
+
+      setTimeout(() => {
+
+        if (currentToken !== navigationToken) return;
+
+        setActive(number);
+
+      }, 700);
+
+    }
+
+  }
+
+  // Floating navigation clicks.
+
+  links.forEach(link => {
+
+    link.addEventListener('click', event => {
+
+      event.preventDefault();
+
+      const number = Number(link.dataset.song);
+
+      navigateToSong(number);
+
+    });
+
+  });
+
+  // Previous / Next buttons.
+
+  document.querySelectorAll('.song-actions button')
+    .forEach(button => {
+
+      button.addEventListener('click', () => {
+
+        const currentCard =
+          button.closest('.song-card');
+
+        const currentNumber =
+          cards.indexOf(currentCard) + 1;
+
+        const nextNumber =
+          currentNumber + Number(button.dataset.step);
+
+        navigateToSong(nextNumber);
+
+      });
+
+    });
+
+  // Detect the currently visible song.
+
+  function updateFromScroll() {
+
+    if (scrollFrame) {
+      cancelAnimationFrame(scrollFrame);
+    }
+
+    scrollFrame = requestAnimationFrame(() => {
+
+      const marker = Math.min(
+        window.innerHeight * 0.34,
+        250
+      );
+
+      let activeNumber = 0;
+
+      cards.forEach((card, index) => {
+
+        if (card.getBoundingClientRect().top <= marker) {
+          activeNumber = index + 1;
+        }
+
+      });
+
+      if (activeNumber) {
+        setActive(activeNumber);
+      }
+
+    });
+
+  }
+
+  window.addEventListener(
+    'scroll',
+    updateFromScroll,
+    {passive: true}
+  );
+
+  window.addEventListener('resize', updateFromScroll);
+
+  // Browser back / forward navigation.
+
+  window.addEventListener('popstate', () => {
+
+    const match =
+      location.hash.match(/^#song-(\d+)$/);
+
+    if (match) {
+
+      navigateToSong(Number(match[1]), false);
+
+    } else if (location.hash === '#invitation') {
+
+      navigationToken++;
+
+      document.getElementById('invitation')
+        .scrollIntoView({
+          behavior: reducedMotion.matches ? 'auto' : 'smooth'
+        });
+
+    }
+
+  });
+
+  // Support direct links such as website.com/#song-4.
+
+  const initial =
+    location.hash.match(/^#song-(\d+)$/);
+
+  if (initial) {
+
+    requestAnimationFrame(() => {
+
+      navigateToSong(Number(initial[1]), false);
+
+    });
+
+  } else {
+
+    updateFromScroll();
+
+  }
+
+})();
+</script>
+
+</body>
+</html>
