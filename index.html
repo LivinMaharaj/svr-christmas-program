@@ -187,6 +187,25 @@ main {
   font-weight: 700;
 }
 
+.directions-button {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: var(--red);
+  color: white;
+  border-radius: 30px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.directions-button .arrow {
+  font-size: .95em;
+  line-height: 1;
+}
+
 .church-link {
   display: inline-block;
   margin-top: 15px;
@@ -481,7 +500,7 @@ footer a {
 <body>
 
 <header>
-  <a href="#invitation" class="brand">S V RESIDENCY</a>
+  <a href="#invitation" class="brand">SVR Christmas Carols ’26</a>
 </header>
 
 <main>
@@ -490,7 +509,7 @@ footer a {
 
 <section class="invitation" id="invitation">
 
-  <div class="eyebrow">Christmas Eve · S V Residency</div>
+  <div class="eyebrow">Christmas Eve · S V Regency</div>
 
   <h1>
     A little music, a little joy,
@@ -509,7 +528,7 @@ footer a {
         src="assets/invitation-poster.webp"
         alt="Christmas Eve invitation for S V Residency"
       >
-      <div class="poster-title">S V RESIDENCY</div>
+      <div class="poster-title">SV Regency</div>
     </div>
 
     <div class="event-details">
@@ -535,6 +554,16 @@ footer a {
           Mysore
         </strong>
       </div>
+
+      <a
+        class="directions-button"
+        href="https://www.google.com/maps/dir/?api=1&destination=Cross%20Cultured%20Church%2C%20Mysore%2C%20India"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>Get Directions</span>
+        <span class="arrow">↗</span>
+      </a>
 
       <a
         class="church-link"
